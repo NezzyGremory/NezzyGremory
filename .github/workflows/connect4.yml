@@ -1,0 +1,54 @@
+name: Connect Four
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: connect4
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'connect4|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Make the move
+        id: move
+        continue-on-error: true
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+          RESULT: ${{ runner.temp }}/result.md
+        run: python games/connect4/play.py
+
+      - name: Commit the board
+        if: steps.move.outcome == 'success'
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md games/connect4/state.json
+          git commit -m "Connect Four move by @$ISSUE_USER"
+          git push
+
+      - name: Reply and close the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/result.md" || true
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
