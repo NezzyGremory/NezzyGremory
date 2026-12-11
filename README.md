@@ -1,204 +1,131 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:6b21a8,100:c084fc&height=220&section=header&text=NEZZY&fontSize=90&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20%E2%80%A2%20Data%20%E2%80%A2%20IoT%20%E2%80%A2%20Game%20Dev%20%E2%80%A2%20Modding&descAlignY=58&descSize=18" alt="NEZZY" width="100%">
+  <img src="./assets/title.svg" width="100%" alt="NEZZY: developer, researcher, modder">
 </p>
 
 <p align="center">
-  <a href="https://github.com/NezzyGremory">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Nezzy+%F0%9F%91%8B;AI+%26+Computer+Vision+Enthusiast;Data+Science+%26+Machine+Learning;IoT+%26+Embedded+Systems+Tinkerer;Game+Developer+%26+Modder;Building+things+from+scratch+%E2%9A%A1" alt="Typing SVG">
-  </a>
+  <a href="#skills"><img src="./assets/btn-skills.svg" width="400" alt="Skills"></a><br>
+  <a href="#projects"><img src="./assets/btn-projects.svg" width="400" alt="Projects"></a><br>
+  <a href="#stats"><img src="./assets/btn-stats.svg" width="400" alt="Stats"></a><br>
+  <a href="#play"><img src="./assets/btn-play.svg" width="400" alt="Play Connect Four"></a><br>
+  <a href="https://github.com/NezzyGremory?tab=repositories"><img src="./assets/btn-repos.svg" width="196" alt="All repos"></a>
+  <a href="#contact"><img src="./assets/btn-contact.svg" width="196" alt="Contact"></a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/HJWRfGjGX"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://instagram.com/_muiiiss"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://tiktok.com/@whoisnezzy"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" alt="TikTok"></a>
-  <a href="mailto:muis85128@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=NezzyGremory&color=9333ea&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
+  Hi, I'm Nezzy. I build tools that help people make sense of datasets and research papers,<br>
+  wire up sensors on ESP32 boards, write a 2D game engine from scratch,<br>
+  and translate or mod games like Dark Souls, Skyrim and Call of Duty when I should be sleeping.
 </p>
 
+<a name="skills"></a>
+<img src="./assets/h-skills.svg" width="100%" alt="Skills">
+
+<img src="./assets/levels.svg" width="100%" alt="Levels: AI and computer vision 6, game dev and modding 6, data science 5, software engineering 5, web and platforms 4, IoT and embedded 3">
+
+| Field | What I actually do there |
+|:--|:--|
+| **AI & Computer Vision** | YOLOv8 waste classification, batik pattern recognition, face recognition with long-term memory |
+| **Game Dev & Modding** | NEXUS 2D engine, Dark Souls translation tooling, Indonesian subtitles for CoD: World at War, Skyrim animation mods |
+| **Data Science** | EDA, KNN and Random Forest, K-Means and hierarchical clustering, return-risk prediction with probability calibration |
+| **Software Engineering** | UML use cases and activity diagrams, database design for HR systems, requirements specs |
+| **Web & Platforms** | Campus ride-hailing app, monitoring dashboards, a browser network simulator |
+| **IoT & Embedded** | ESP32 with servos and sensors, water level monitoring, phone accelerometer vibration alerts over WebSocket |
+
+<br>
+
 <p align="center">
-  <img src="./assets/banner.png" alt="Header Banner" width="100%">
+  <img src="./assets/inventory.svg" width="100%" alt="Tech stack: C++, C#, Python, JavaScript, TypeScript, Lua, R, HTML5, Markdown, Jupyter, FastAPI, .NET, OpenGL, MySQL, SQLite, Prisma, ESP32, Arduino, Google Cloud, Heroku, Datadog, Git, GitHub, GitHub Actions, GitLab CI, Unity, Unreal Engine, Godot, Steam, Epic Games, Ubisoft, Blender, Photoshop, Illustrator, Lightroom, SketchUp, Canva">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
-
-## 👾 About Me
-
-```yaml
-name: Nezzy
-role: Developer · Researcher · Modder
-currently:
-  - building AI tools for data & academic research
-  - making a 2D game engine from scratch (NEXUS Engine)
-  - hacking on IoT prototypes with ESP32
-interests: [AI, Computer Vision, Data Science, IoT, Game Dev, Game Modding]
-motto: "Build it from scratch, then make it better."
-```
-
-## 🧭 What I Work On
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 AI & Computer Vision</h3>
-      Image classification, object detection and face recognition. CNN / YOLOv8 models, AI companions with long-term memory and LLM responses.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Data Science & Analytics</h3>
-      EDA, classification (KNN, Random Forest), clustering (K-Means, Hierarchical), risk prediction and probability calibration.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📡 IoT & Embedded</h3>
-      ESP32 + sensors + servos, water level monitoring, real-time vibration detection over WebSocket.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Game Dev & Modding</h3>
-      A custom 2D game engine in Python, translation tools for Dark Souls, Indonesian subtitles for CoD, Skyrim animation mods, Discord Rich Presence clients.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Web & Platforms</h3>
-      Dashboards, research web apps, campus ride-hailing platform, network simulators.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Software Engineering</h3>
-      UML modeling, database design, requirements and system analysis.
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
-
-## 💻 Tech Stack
-
-**🔤 Languages**
-<br>
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-
-**🧠 AI, Data & Backend**
-<br>
-![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-
-**📡 IoT & Embedded**
-<br>
-![Espressif](https://img.shields.io/badge/espressif-E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-
-**☁️ Cloud & Monitoring**
-<br>
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
-
-**🎮 Game Engines & Platforms**
-<br>
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black)
-
-**🎨 Design & 3D**
-<br>
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-**🔧 DevOps & Tools**
-<br>
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
-
-## 🚀 Featured Projects
+<a name="projects"></a>
+<img src="./assets/h-projects.svg" width="100%" alt="Projects">
 
 <p align="center">
-  <a href="https://github.com/NezzyGremory/Data-Overview-Research-Assistant"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=Data-Overview-Research-Assistant&theme=aura" alt="Data-Overview-Research-Assistant"></a>
-  <a href="https://github.com/NezzyGremory/VELA"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=VELA&theme=aura" alt="VELA"></a>
-  <a href="https://github.com/NezzyGremory/Kokoro-AI-Companion"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=Kokoro-AI-Companion&theme=aura" alt="Kokoro-AI-Companion"></a>
-  <a href="https://github.com/NezzyGremory/NEXUS-Engine"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=NEXUS-Engine&theme=aura" alt="NEXUS-Engine"></a>
-  <a href="https://github.com/NezzyGremory/Smart-Trash-Bin"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=Smart-Trash-Bin&theme=aura" alt="Smart-Trash-Bin"></a>
-  <a href="https://github.com/NezzyGremory/TerraScope-AI"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=TerraScope-AI&theme=aura" alt="TerraScope-AI"></a>
-  <a href="https://github.com/NezzyGremory/seismic-vibration-detector"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=seismic-vibration-detector&theme=aura" alt="seismic-vibration-detector"></a>
-  <a href="https://github.com/NezzyGremory/ReturnWise"><img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=NezzyGremory&repo=ReturnWise&theme=aura" alt="ReturnWise"></a>
+  <a href="https://github.com/NezzyGremory/Data-Overview-Research-Assistant"><img src="./assets/ach-data-overview.svg" width="49%" alt="Data Overview: dataset and research assistant"></a>
+  <a href="https://github.com/NezzyGremory/Kokoro-AI-Companion"><img src="./assets/ach-kokoro.svg" width="49%" alt="Kokoro: face recognition companion"></a>
+  <a href="https://github.com/NezzyGremory/NEXUS-Engine"><img src="./assets/ach-nexus.svg" width="49%" alt="NEXUS Engine: 2D game engine in Python"></a>
+  <a href="https://github.com/NezzyGremory/Smart-Trash-Bin"><img src="./assets/ach-trash-bin.svg" width="49%" alt="Smart Trash Bin: YOLOv8 and ESP32 waste sorter"></a>
+  <a href="https://github.com/NezzyGremory/TerraScope-AI"><img src="./assets/ach-terrascope.svg" width="49%" alt="TerraScope AI: geospatial prediction"></a>
+  <a href="https://github.com/NezzyGremory/seismic-vibration-detector"><img src="./assets/ach-seismic.svg" width="49%" alt="Seismic Detector: phone vibration alerts"></a>
+  <a href="https://github.com/NezzyGremory/ReturnWise"><img src="./assets/ach-returnwise.svg" width="49%" alt="ReturnWise: e-commerce return risk"></a>
+  <a href="https://github.com/NezzyGremory/GLAGORA"><img src="./assets/ach-glagora.svg" width="49%" alt="GLAGORA: monitoring and analytics"></a>
 </p>
 
 <details>
-  <summary><b>🕹️ Game Modding & Tools</b></summary>
+  <summary><b>Game mods and tools</b></summary>
   <br>
 
 | Project | What it does |
 |:--|:--|
 | [SoulsForge](https://github.com/NezzyGremory/SoulsForge-Dark-Souls-Remasted-Translation-Tool-) | Translation tool for Dark Souls Remastered |
-| [CoD World at War Indonesian Subtitle](https://github.com/NezzyGremory/CoD-World-At-War-Indonesian-subtitle-) | Indonesian subtitle mod for CoD 5 |
+| [CoD: World at War Indonesian subtitles](https://github.com/NezzyGremory/CoD-World-At-War-Indonesian-subtitle-) | Indonesian subtitle mod for CoD 5 |
 | [Tomb Raider Discord RPC](https://github.com/NezzyGremory/Tomb-Raider-Definitive-Edition-Discord-RPC) | Discord Rich Presence client for Tomb Raider (2013) |
 | [Speed Animation Skyrim](https://github.com/NezzyGremory/Speed-Animation-Skyrim-Project) | Animation modding for Skyrim Legendary Edition |
 
 </details>
 
 <details>
-  <summary><b>🔬 More AI, Data & IoT</b></summary>
+  <summary><b>More data, AI and IoT builds</b></summary>
   <br>
 
 | Project | What it does |
 |:--|:--|
-| [GLAGORA](https://github.com/NezzyGremory/GLAGORA) | Glagah Intelligent Monitoring & Resource Analytics |
+| [Dataset Research](https://github.com/NezzyGremory/Dataset-Research-Web) | Desktop app that turns a dataset into research directions |
 | [MELBA](https://github.com/NezzyGremory/MELBA) | Mathematical Economics Learning-Based Algorithm |
-| [Batik Pekalongan AI-CV](https://github.com/NezzyGremory/Batik-Pekalongan-AI-CV) | Batik Pekalongan identification with computer vision |
-| [Water Level Monitor IoT](https://github.com/NezzyGremory/Water-Level-Monitor-IoT-Project) | IoT water level monitoring |
-| [ANJEM](https://github.com/NezzyGremory/ANJEM-Antar-Jemput-Kampus) | Campus ride-hailing platform |
+| [Batik Pekalongan AI-CV](https://github.com/NezzyGremory/Batik-Pekalongan-AI-CV) | Identifies Pekalongan batik motifs with computer vision |
+| [Water Level Monitor](https://github.com/NezzyGremory/Water-Level-Monitor-IoT-Project) | IoT water level monitoring |
+| [ANJEM](https://github.com/NezzyGremory/ANJEM-Antar-Jemput-Kampus) | Ride-hailing platform for students on campus |
 | [Network Architecture Simulator](https://github.com/NezzyGremory/-Network-Architecture-Simulator) | Network simulation in the browser |
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
-
-## 📊 GitHub Stats
+<a name="stats"></a>
+<img src="./assets/h-stats.svg" width="100%" alt="Stats">
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=NezzyGremory&theme=aura&show_icons=true&include_all_commits=true&count_private=true" alt="Stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=NezzyGremory&theme=aura&layout=compact&langs_count=8" alt="Top languages">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=NezzyGremory&show_icons=true&count_private=true&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&icon_color=7fd858&border_color=000000&border_radius=0&disable_animations=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=NezzyGremory&layout=compact&langs_count=8&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&border_color=000000&border_radius=0&disable_animations=true" alt="Most used languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=NezzyGremory&theme=aura" alt="Streak">
+  <img src="https://streak-stats.demolab.com/?user=NezzyGremory&background=1C201A&border=000000&stroke=3A3A3A&ring=7FD858&fire=F2D94E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7FD858&sideLabels=7FD858&dates=BDBDBD&border_radius=0&disable_animations=true" alt="Contribution streak">
 </p>
 
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=NezzyGremory&theme=dracula&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies">
-</p>
+<a name="play"></a>
+<img src="./assets/h-play.svg" width="100%" alt="Connect Four">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NezzyGremory/NezzyGremory/output/snake-dark.svg">
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/NezzyGremory/NezzyGremory/output/snake.svg">
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
-
-## 🎮 Play Connect Four With Me!
-
-Anyone can play. Click a column number, then hit **Submit new issue**. A GitHub Action drops your disc and updates this board in about a minute. Get four in a row (horizontal, vertical or diagonal) to win.
+Anyone can play. Click a column number, then press **Submit new issue**. A GitHub Action drops your block and redraws the board in about a minute. Four in a row (across, down or diagonal) wins.
 
 <div align="center">
 
 <!-- CONNECT4:START -->
-**Turn:** Red 🔴 &nbsp;·&nbsp; click a column number to drop a disc
+**Turn:** Green 🟩 &nbsp;·&nbsp; click a column number to drop a block
 
 | [**1**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C1&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**2**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C2&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**3**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C3&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**4**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C4&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**5**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C5&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**6**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C6&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) | [**7**](https://github.com/NezzyGremory/NezzyGremory/issues/new?title=connect4%7Cdrop%7C7&body=Just+click+%2A%2ASubmit+new+issue%2A%2A.+Don%27t+change+the+title.%0A%0AGame+bot+will+make+your+move+in+about+a+minute.) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
+| ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ |
 
 <!-- CONNECT4:END -->
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b21a8,100:c084fc&height=3&section=header" width="100%">
+<a name="contact"></a>
+<img src="./assets/h-contact.svg" width="100%" alt="Contact">
 
 <p align="center">
-  <img src="./assets/nezzy.gif" alt="Nezzy" width="100%">
+  <a href="https://discord.gg/HJWRfGjGX"><img src="./assets/btn-discord.svg" width="196" alt="Discord"></a>
+  <a href="https://instagram.com/_muiiiss"><img src="./assets/btn-instagram.svg" width="196" alt="Instagram"></a>
+  <a href="https://tiktok.com/@whoisnezzy"><img src="./assets/btn-tiktok.svg" width="196" alt="TikTok"></a>
+  <a href="mailto:muis85128@gmail.com"><img src="./assets/btn-email.svg" width="196" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,50:6b21a8,100:1a0b2e&height=120&section=footer" width="100%">
+  <img src="https://komarev.com/ghpvc/?username=NezzyGremory&color=3c8527&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
 </p>
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by!">

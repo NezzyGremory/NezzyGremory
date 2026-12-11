@@ -13,14 +13,14 @@ import sys
 import urllib.parse
 
 ROWS, COLS = 6, 7
-EMPTY, RED, YELLOW = ".", "R", "Y"
-DISC = {EMPTY: "⚪", RED: "🔴", YELLOW: "🟡"}
-NAME = {RED: "Red 🔴", YELLOW: "Yellow 🟡"}
+EMPTY, GREEN, GOLD = ".", "G", "Y"
+DISC = {EMPTY: "⬛", GREEN: "🟩", GOLD: "🟨"}
+NAME = {GREEN: "Green 🟩", GOLD: "Gold 🟨"}
 START, END = "<!-- CONNECT4:START -->", "<!-- CONNECT4:END -->"
 
 
 def new_state():
-    return {"board": [EMPTY * COLS for _ in range(ROWS)], "turn": RED,
+    return {"board": [EMPTY * COLS for _ in range(ROWS)], "turn": GREEN,
             "winner": None, "moves": [], "players": {}}
 
 
@@ -59,7 +59,7 @@ def render(state, repo):
     elif state["winner"]:
         lines.append(f"**{NAME[state['winner']]} wins!** 🏆 " + issue_link(repo, "connect4|new", "Start a new game"))
     else:
-        lines.append(f"**Turn:** {NAME[state['turn']]} &nbsp;·&nbsp; click a column number to drop a disc")
+        lines.append(f"**Turn:** {NAME[state['turn']]} &nbsp;·&nbsp; click a column number to drop a block")
     lines.append("")
     header = []
     for c in range(COLS):
@@ -109,7 +109,7 @@ def main():
             players = state["players"]
             state = new_state()
             state["players"] = players
-            msg, ok = "New game started. Red 🔴 goes first.", True
+            msg, ok = "New game started. Green 🟩 goes first.", True
         else:
             msg = "A game is still in progress. Finish it first!"
     elif len(parts) == 3 and parts[:2] == ["connect4", "drop"] and parts[2].isdigit() and 1 <= int(parts[2]) <= COLS:
@@ -127,13 +127,13 @@ def main():
                 state["players"][user] = state["players"].get(user, 0) + 1
                 if wins(state["board"], r, col, disc):
                     state["winner"] = disc
-                    msg = f"{NAME[disc]} dropped in column {col + 1} and **won the game!** 🏆"
+                    msg = f"{NAME[disc]} dropped a block in column {col + 1} and **won the game!** 🏆"
                 elif all(state["board"][0][c] != EMPTY for c in range(COLS)):
                     state["winner"] = "draw"
                     msg = "Board is full. It's a draw!"
                 else:
-                    state["turn"] = YELLOW if disc == RED else RED
-                    msg = f"{NAME[disc]} dropped in column {col + 1}. Now it's {NAME[state['turn']]}'s turn."
+                    state["turn"] = GOLD if disc == GREEN else GREEN
+                    msg = f"{NAME[disc]} dropped a block in column {col + 1}. Now it's {NAME[state['turn']]}'s turn."
     else:
         msg = "I don't understand that move. Use the links on the profile README."
 
