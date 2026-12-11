@@ -83,12 +83,12 @@
 <img src="./assets/h-stats.svg" width="100%" alt="Stats">
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=NezzyGremory&show_icons=true&count_private=true&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&icon_color=7fd858&border_color=000000&border_radius=0&disable_animations=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=NezzyGremory&layout=compact&langs_count=8&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&border_color=000000&border_radius=0&disable_animations=true" alt="Most used languages">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=NezzyGremory&show_icons=true&count_private=true&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&icon_color=7fd858&border_color=000000&border_radius=0" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=NezzyGremory&layout=compact&langs_count=8&bg_color=1c201a&title_color=7fd858&text_color=e8e8e8&border_color=000000&border_radius=0" alt="Most used languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=NezzyGremory&background=1C201A&border=000000&stroke=3A3A3A&ring=7FD858&fire=F2D94E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7FD858&sideLabels=7FD858&dates=BDBDBD&border_radius=0&disable_animations=true" alt="Contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=NezzyGremory&background=1C201A&border=000000&stroke=3A3A3A&ring=7FD858&fire=F2D94E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7FD858&sideLabels=7FD858&dates=BDBDBD&border_radius=0" alt="Contribution streak">
 </p>
 
 <a name="play"></a>
